@@ -1,8 +1,8 @@
 {
   "_meta": {
     "version": 1,
-    "last_updated": "2026-12-17T12:36:58.397652+00:00",
-    "total_papers": 6638
+    "last_updated": "2026-12-18T12:31:37.207192+00:00",
+    "total_papers": 6711
   },
   "2604.25788": {
     "title": "KinDER: A Physical Reasoning Benchmark for Robot Learning and Planning",
@@ -301688,6 +301688,3263 @@
     "key_terms": [],
     "journal_ref": null,
     "comment": "14 pages, 15 figures, 10 tables. Submitted to IEEE Transactions on Vehicular Technology on November 23, 2026",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29351": {
+    "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+    "authors": [
+      "Yan Huang",
+      "Linqing Zhong",
+      "Yang Zhao",
+      "Yingqiao Wang",
+      "Xinyue Zhang",
+      "Yuan Xu",
+      "Ziyu Xiong",
+      "Jing Wu",
+      "Renxue Wan",
+      "Bingcheng Peng",
+      "Aogelijiang Niyazi",
+      "Daizhen Lv",
+      "Lianjin Ye",
+      "Zhiwen Hou",
+      "Bowen Jiang",
+      "Kunyu Yu",
+      "Guanghui Ren",
+      "Xuan Hu",
+      "Zhikai Cai",
+      "Geng Xi",
+      "Wenbo Ding",
+      "Maoqing Yao"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:38:59+00:00",
+    "updated": "2026-12-17T18:38:59+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29351v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29351v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29342": {
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "authors": [
+      "Hao Chen",
+      "Guodong Lv",
+      "Kewei Zhang",
+      "Wenbo Huang",
+      "Yintianrun Zhang",
+      "Daquan Zhou"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:34:37+00:00",
+    "updated": "2026-12-17T18:34:37+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29342v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29342v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "23 pages, 8 figures, 10 tables. Project page: https://dagroup-pku.github.io/SwiftWAM/; Code: https://github.com/DAGroup-PKU/SwiftWAM",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29337": {
+    "title": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+    "authors": [
+      "Erwin Coumans",
+      "Eric Heiden",
+      "Stan Birchfield"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:32:06+00:00",
+    "updated": "2026-12-17T18:32:06+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29337v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29337v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Metamorphysics: A GPU Physics Engine for Real2Sim2Real Robotics",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "24 pages, 14 figures",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29333": {
+    "title": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+    "authors": [
+      "Ziqian Wang",
+      "Haoyang Wu",
+      "Fan Yang",
+      "Dmitry Berenson"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:31:24+00:00",
+    "updated": "2026-12-17T18:31:24+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29333v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29333v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "WISP: Dexterous Manipulation Policies from Scratch via Weight Space Programming",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29330": {
+    "title": "Flow Policy Optimization with Steerable Editing",
+    "authors": [
+      "Wenkai Guo",
+      "Ziwei Wang"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:29:03+00:00",
+    "updated": "2026-12-17T18:29:03+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29330v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29330v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Flow Policy Optimization with Steerable Editing",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Accepted at ICLR 2027. 26 pages, 8 figures",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29267": {
+    "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+    "authors": [
+      "Chuye Hong",
+      "Qiayuan Liao",
+      "Koushil Sreenath"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.LG",
+      "cs.MA"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T17:57:48+00:00",
+    "updated": "2026-12-17T17:57:48+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29267v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29267v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "19 pages, 9 figures, 6 tables. Project page: https://mabptt.github.io",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29072": {
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "authors": [
+      "Zigeng Chen",
+      "Zhenxiong Tan",
+      "Ruonan Yu",
+      "Xinchao Wang"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T16:26:37+00:00",
+    "updated": "2026-12-17T16:26:37+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29072v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29072v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "PEAR-Go: Learning to Use Robots Efficiently",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Work in progress. Code is available at: https://github.com/czg1225/PEAR-Go",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29037": {
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "authors": [
+      "Yuanhao Guo",
+      "Junhao Tan",
+      "Hejun Zhang",
+      "Boxuan Dong",
+      "Bin Xiao",
+      "Junyi Hu",
+      "Zhenxiong Tan",
+      "Weihao Yu"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T16:11:43+00:00",
+    "updated": "2026-12-17T16:11:43+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29037v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29037v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "28 pages, 15 figures, 21 tables. Code: https://github.com/iPPLab/DirectAct",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28978": {
+    "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+    "authors": [
+      "Linqi Han",
+      "Yifu Yuan",
+      "Yaoting Huang",
+      "Shuoheng Zhang",
+      "Xianze Yao",
+      "Jiarui He",
+      "Chengwen Li",
+      "Pengyi Li",
+      "Hongyao Tang",
+      "Yan Zheng",
+      "Jianye Hao"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T15:51:15+00:00",
+    "updated": "2026-12-17T15:51:15+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28978v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28978v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28923": {
+    "title": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+    "authors": [
+      "Jooyoung Bae",
+      "Kyung-Rok Rho",
+      "Chaeyoung Lee",
+      "Seong-Woo Kim"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T15:29:04+00:00",
+    "updated": "2026-12-17T15:29:04+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28923v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28923v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "MOTIF: A Language-Annotated Motion Capture Dataset with Integrated Fingers",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "9 pages, 6 figures. Dataset: https://motifdataset.github.io/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28879": {
+    "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+    "authors": [
+      "Zidong Wang",
+      "Bolun Wang",
+      "Zile Wang",
+      "Runjia Qian",
+      "Guanjie Chen",
+      "Fan Xie",
+      "Xiaoyang Tang",
+      "Yaokun Li",
+      "Yuhan Zhou",
+      "Xingyu Lai",
+      "Zeyu Lu",
+      "Xiangyuan Xue",
+      "Fan Wu",
+      "Yunyi Li",
+      "Zexiang Liu",
+      "Fei Kang",
+      "Mengyin An",
+      "Yaohui Wang",
+      "Wanli Ouyang",
+      "Yang Liu",
+      "Yangguang Li"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T15:07:48+00:00",
+    "updated": "2026-12-17T15:07:48+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28879v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28879v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28667": {
+    "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+    "authors": [
+      "Nilay Kushawaha",
+      "Carlo Alessi",
+      "Satvik Sharma",
+      "Lorenzo Natale",
+      "Egidio Falotico",
+      "Fares Abu Dakka"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T13:33:01+00:00",
+    "updated": "2026-12-17T13:33:01+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28667v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28667v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28606": {
+    "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+    "authors": [
+      "Shuai Shao",
+      "Yao Li",
+      "Chenxi Li",
+      "Yuxuan Xiao",
+      "WeiKai Shi",
+      "Wuyang Zhang"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T13:07:21+00:00",
+    "updated": "2026-12-17T13:07:21+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28606v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28606v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28590": {
+    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "authors": [
+      "Runjia Qian",
+      "Yunhan Zhou",
+      "Fan Wu",
+      "Jiaxing Li",
+      "Fan Xie",
+      "Zile Wang",
+      "Guanjie Chen",
+      "Kai Zou",
+      "Yaokun Li",
+      "Zidong Wang",
+      "Jihai Zhang",
+      "Yunyi Li",
+      "Xingyu Lai",
+      "Bolun Wang",
+      "Zexiang Liu",
+      "Yuzhong Wu",
+      "Fei Kang",
+      "Mengyin An",
+      "Hua Xue",
+      "Boyi Jiang",
+      "Yaohui Wang",
+      "Yang Liu",
+      "Yangguang Li"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T13:00:36+00:00",
+    "updated": "2026-12-17T13:00:36+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28590v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28590v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project page: https://unia0735.github.io/roboforcing",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28589": {
+    "title": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+    "authors": [
+      "Xiefeng Wu",
+      "Shu Zhang",
+      "Gengyou Liu",
+      "Yilan Lv",
+      "Qixiang Han",
+      "Zhiyang Han",
+      "Xinchen Ma",
+      "Yisong Ding",
+      "Zhenhao Ma",
+      "Mingyu Hu"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-17T13:00:28+00:00",
+    "updated": "2026-12-17T13:00:28+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28589v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28589v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "ReSoccer: Learning Generalized Humanoid Soccer Skills via Human-in-the-Loop Recursive Improvement",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "https://rsi-humanoid-soccer.github.io/rsi_humanoid_soccer/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28459": {
+    "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+    "authors": [
+      "Jonathan Brokman",
+      "Sindhu Padakandla",
+      "Roman Vainshtein"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T11:57:42+00:00",
+    "updated": "2026-12-17T11:57:42+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28459v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28459v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28413": {
+    "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+    "authors": [
+      "Yiqing Wang",
+      "Congsheng Xu",
+      "Dongping Chen",
+      "Yi Yang",
+      "Ziheng Xi",
+      "Xiangcheng Liu",
+      "Wei Xiao",
+      "Mingzhe Ye",
+      "Wenchao Yue",
+      "Qi Zhang",
+      "Zhisheng Zheng",
+      "Haonan Wang",
+      "Xiaokang Yang",
+      "Zhijie Deng",
+      "Yao Mu"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T11:09:48+00:00",
+    "updated": "2026-12-17T11:09:48+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28413v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28413v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project page: https://yeezie6.github.io/MetHoR/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28344": {
+    "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+    "authors": [
+      "Wenhui Huang",
+      "Tianyu Li",
+      "Yuman Gao",
+      "Daoyuan Zhu",
+      "Jianfei Yang"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T10:24:57+00:00",
+    "updated": "2026-12-17T10:24:57+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28344v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28344v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28315": {
+    "title": "Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation",
+    "authors": [
+      "Weiyuan Liu",
+      "Zhexi Wen",
+      "Zhi Hou",
+      "Bing Han",
+      "Zelin Nie",
+      "Zhibin Zhao",
+      "Xuefeng Chen"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T10:09:32+00:00",
+    "updated": "2026-12-17T10:09:32+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28315v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28315v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Unsupervised Discovery of Kinematics-Regularized Action Abstractions for Robotic Manipulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project page: https://xiaolanliu.github.io/Discovery-of-Action-Abstraction/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28310": {
+    "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+    "authors": [
+      "Shengyuan Wang",
+      "Chunjia Zhu",
+      "Fengli Xu",
+      "Wei Wu",
+      "Chen Gao",
+      "Yong Li"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T10:06:06+00:00",
+    "updated": "2026-12-17T10:06:06+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28310v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28310v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "30 pages, 7 figures, 21 tables",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28275": {
+    "title": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+    "authors": [
+      "Jindou Jia",
+      "Tuo An",
+      "Kuangji Zuo",
+      "Zhuoyuan Yu",
+      "Jingliang Li",
+      "Bofan Lyu",
+      "Jiaqi Bai",
+      "Jiahua Dong",
+      "Jianfei Yang"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T09:45:24+00:00",
+    "updated": "2026-12-17T09:45:24+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28275v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28275v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "SuperServo: How Can Precise System 0 Empower System 2 for Robotics?",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "6 pages, 8 figures",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28265": {
+    "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+    "authors": [
+      "Jingchen Nie",
+      "Ningyue Wang",
+      "Rongjin Zheng",
+      "Guangqi Jiang",
+      "Yuxuan Xu",
+      "Kunqi Xu",
+      "Mengdi Xu",
+      "Mingyu Ding",
+      "Xueyan Zou"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T09:37:29+00:00",
+    "updated": "2026-12-17T09:37:29+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28265v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28265v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project page, videos, and interactive demos: https://tsingqingyun.github.io/AOE-Act-Observe-Evolve/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28200": {
+    "title": "ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation",
+    "authors": [
+      "Yiding Tian",
+      "Yixiang Chen",
+      "Shixiong Xu",
+      "Changyuan Wen",
+      "Hongyuan Yu",
+      "Yan Huang"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T08:49:56+00:00",
+    "updated": "2026-12-17T08:49:56+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28200v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28200v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28140": {
+    "title": "DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators",
+    "authors": [
+      "Manabu Endo",
+      "Yuta Koda",
+      "Norio Nagatsuka"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T08:07:52+00:00",
+    "updated": "2026-12-17T08:07:52+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28140v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28140v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "DAS-Sim2Real: A Decoupled Actuator--Spring Sim2Real Framework for Reinforcement Learning with High-Reduction-Ratio, Low-Stiffness Series Elastic Actuators",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "8 pages, 9 figures",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28126": {
+    "title": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+    "authors": [
+      "Daehwa Kim",
+      "Yolanda X. Zhu",
+      "Shuangyu Xie",
+      "Uksang Yoo",
+      "Justin Kerr",
+      "Kaiyuan Chen",
+      "Ken Goldberg"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T07:54:41+00:00",
+    "updated": "2026-12-17T07:54:41+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28126v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28126v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28082": {
+    "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+    "authors": [
+      "Whoi Ree Ha",
+      "Tackgeun You",
+      "Hwasup Lim"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-17T07:24:28+00:00",
+    "updated": "2026-12-17T07:24:28+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28082v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28082v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28005": {
+    "title": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL",
+    "authors": [
+      "Yongjae Shin",
+      "Seongmin Kim",
+      "Jongseong Chae",
+      "Jongeui Park",
+      "Jeongwoo Park",
+      "Youngchul Sung"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T06:21:57+00:00",
+    "updated": "2026-12-17T06:21:57+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28005v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28005v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "8 pages, 6 figures, 2 tables",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28003": {
+    "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+    "authors": [
+      "HyunSeo Jang",
+      "Seung-Hyun Kong"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T06:21:37+00:00",
+    "updated": "2026-12-17T06:21:37+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28003v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28003v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "8 pages, 7 figures, 4 tables",
+    "relevance_tier": "peripheral"
+  },
+  "2612.27871": {
+    "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+    "authors": [
+      "Zesen Wang",
+      "Ruixiao Zhu",
+      "Wei Chen",
+      "Ruihao Xiao",
+      "Xinhai Sun"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.RO"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-17T04:11:31+00:00",
+    "updated": "2026-12-17T04:11:31+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27871v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27871v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.27559": {
+    "title": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
+    "authors": [
+      "Patrick S. Ermisch",
+      "Eric Guiffo Kaigom"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-16T21:43:55+00:00",
+    "updated": "2026-12-16T21:43:55+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27559v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27559v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Benchmarking Deep Reinforcement Learning With Runtime Safety Monitoring for Cartesian Path Tracking of Free-Floating Space Robot Manipulators",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": "IEEE Access, vol. 14, pp. 187929-187955, 2026",
+    "comment": "26 pages, 19 figures, 15 tables. Published in IEEE Access",
+    "relevance_tier": "peripheral"
+  },
+  "2612.27445": {
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "authors": [
+      "Dwip Dalal",
+      "Chahit Jain",
+      "Aditya Potnis",
+      "Paul Pamichev",
+      "Yanlin Chen",
+      "Svetlana Lazebnik",
+      "Unnat Jain"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-16T19:29:29+00:00",
+    "updated": "2026-12-16T19:29:29+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27445v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27445v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "embodied_ai",
+    "one_line_summary": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Code: github.com/dwipddalal/ContrastFlow",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29444": {
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "authors": [
+      "Umair Nawaz",
+      "Ufaq Khan",
+      "Abdelrahman M. Shaker",
+      "Muhammad Haris Khan",
+      "Salman Khan",
+      "Fahad Shahbaz Khan"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T18:59:57+00:00",
+    "updated": "2026-12-17T18:59:57+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29444v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29444v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Accepted at ICLR 2027",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29441": {
+    "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+    "authors": [
+      "Yiwei Lyu",
+      "Stefano Ambrogio",
+      "Ziyun Li",
+      "Anxhelo Diko",
+      "Honglak Lee",
+      "Todd C. Hollon",
+      "Chiao Liu",
+      "Barbara De Salvo",
+      "Jieyu Lin"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T18:59:45+00:00",
+    "updated": "2026-12-17T18:59:45+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29441v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29441v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29429": {
+    "title": "Hybrid Analytic Differentiability for Physics Simulation",
+    "authors": [
+      "Eliot Xing",
+      "Eric Heiden",
+      "Miles Macklin"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:58:36+00:00",
+    "updated": "2026-12-17T18:58:36+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29429v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29429v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Hybrid Analytic Differentiability for Physics Simulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "27 pages, 8 figures, 2 tables",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29375": {
+    "title": "WAMology: What Matters in World Action Modeling",
+    "authors": [
+      "Elie Aljalbout",
+      "Moritz Reuss",
+      "Alperen Degirmenci",
+      "Jenai Xuning Yang",
+      "Yashraj Narang",
+      "Fabio Ramos"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:47:30+00:00",
+    "updated": "2026-12-17T18:47:30+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29375v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29375v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "WAMology: What Matters in World Action Modeling",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29367": {
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "authors": [
+      "Shuhong Zheng",
+      "Sushant Veer",
+      "Thomas Tian",
+      "Han Qi",
+      "Yulong Cao",
+      "Chaowei Xiao",
+      "Yan Wang",
+      "Igor Gilitschenski",
+      "Boris Ivanovic",
+      "Marco Pavone",
+      "Xinshuo Weng"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T18:44:06+00:00",
+    "updated": "2026-12-17T18:44:06+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29367v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29367v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "32 pages, 17 figures, Project Page: https://zsh2000.github.io/dangerworld/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29261": {
+    "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+    "authors": [
+      "Albert J. Zhai",
+      "Huang Huang",
+      "Yide Shentu",
+      "Philipp Wu"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T17:55:10+00:00",
+    "updated": "2026-12-17T17:55:10+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29261v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29261v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Imitative Autonomous Play for Robotic World Model Data Collection",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project page (with code and data): https://ajzhai.github.io/imitative-auto-play/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29238": {
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "authors": [
+      "Juanxi Tian",
+      "Jiadong Hou",
+      "Xin Lin",
+      "Baiang Li",
+      "Boxue Yang",
+      "Hanqing Wang",
+      "Zhenhao Zhang",
+      "Haitian Zheng",
+      "Zhifei Zhang",
+      "Truong Nguyen",
+      "Jianfei Yang",
+      "Yeying Jin",
+      "Ming-Hsuan Yang",
+      "Felix Heide",
+      "Wei Xiong",
+      "Enze Xie",
+      "Wanhua Li"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T17:43:42+00:00",
+    "updated": "2026-12-17T17:43:42+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29238v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29238v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "74 pages, 14 figures, 19 tables. Project page: https://openenvision.org/WorldAtlas ; Code: https://github.com/OpenEnvision/WorldAtlas",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29191": {
+    "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+    "authors": [
+      "Jai Bardhan",
+      "Elizaveta Isianova",
+      "Josef Sivic",
+      "Vladimir Petrik"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T17:21:22+00:00",
+    "updated": "2026-12-17T17:21:22+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29191v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29191v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "42 pages (11 main + 31 supplementary), 13 figures, 44 tables. Project page: https://jaibardhan.com/dualwm/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29130": {
+    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+    "authors": [
+      "Israel Ben David",
+      "Noam Issachar",
+      "Matan Levy",
+      "Dani Lischinski"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T16:53:57+00:00",
+    "updated": "2026-12-17T16:53:57+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29130v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29130v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project page is available at https://www.ibendavid.com/stereograft/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28983": {
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "authors": [
+      "Shilong Zou",
+      "Qinghua Xing",
+      "Guoze Sun",
+      "Shilin Zhang",
+      "Zeyuan Ding",
+      "Yi Zhang",
+      "Yuhang Huang",
+      "Lingfeng Tan",
+      "Junwei Liao",
+      "Zebin Huang",
+      "Wei Li",
+      "Ke Cheng",
+      "Han Dong",
+      "Yijie Tang",
+      "Yong Dai",
+      "Jian Tang",
+      "Xiaozhu Ju"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T15:52:42+00:00",
+    "updated": "2026-12-17T15:52:42+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28983v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28983v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project page: https://zoushilong1024.github.io/Pelican-Sim2.0/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28941": {
+    "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+    "authors": [
+      "Meihao Fan",
+      "Yuanlong Larry Di",
+      "Hongyang Cheng",
+      "Sicheng Hu",
+      "Weimin Ouyang",
+      "YuTong Chen",
+      "Hao Jiang",
+      "Gyeryung Oh",
+      "Yijie Xu",
+      "Peterson Co",
+      "Shaolei Zhang",
+      "Yuan Zhang",
+      "Shiji Zhou",
+      "Fangyuan Zhao",
+      "Rui Ma",
+      "Ju Fan",
+      "Zhongxia Zhao",
+      "Huajie Tan",
+      "Shanghang Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T15:34:41+00:00",
+    "updated": "2026-12-17T15:34:41+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28941v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28941v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28897": {
+    "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+    "authors": [
+      "Nicholas Waltz",
+      "Robbie Coomber",
+      "Marcus Hof",
+      "Alex Lebedev"
+    ],
+    "categories": [
+      "cs.CV",
+      "stat.ML"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T15:15:53+00:00",
+    "updated": "2026-12-17T15:15:53+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28897v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28897v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28870": {
+    "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+    "authors": [
+      "Yuqun Wu",
+      "Vikram Voleti",
+      "Mallikarjun Byrasandra Ramalinga Reddy",
+      "Henry Che",
+      "Wei Cao",
+      "Derek Hoiem",
+      "Shenlong Wang",
+      "Shimon Vainer",
+      "Mark Boss"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T15:03:22+00:00",
+    "updated": "2026-12-17T15:03:22+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28870v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28870v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28804": {
+    "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+    "authors": [
+      "Zinan Liu",
+      "Zhaolin Men",
+      "Chengbo Yan",
+      "Qiutian Li",
+      "Yawei Li",
+      "Cheston Tan",
+      "Lin Wang"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.LG",
+      "cs.NE"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T14:36:32+00:00",
+    "updated": "2026-12-17T14:36:32+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28804v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28804v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "10 pages, 5 figures, 2 tables",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28765": {
+    "title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+    "authors": [
+      "Hongjun Xu",
+      "Jiaxin Bai"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-17T14:20:03+00:00",
+    "updated": "2026-12-17T14:20:03+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28765v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28765v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "32 pages. Project page: https://hkbu-knowcomp.github.io/MosaicPFN/ Code: https://github.com/HKBU-KnowComp/MosaicPFN",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28750": {
+    "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+    "authors": [
+      "Jie Zhang"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.RO"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-17T14:13:52+00:00",
+    "updated": "2026-12-17T14:13:52+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28750v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28750v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "17 pages, 4 figures",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28724": {
+    "title": "Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences",
+    "authors": [
+      "Jinshen Zhang",
+      "Tianhao Zhao",
+      "Hang Long",
+      "Huipeng Guo",
+      "Wenbing Li",
+      "Qi Zhang",
+      "Zikai Song",
+      "Kaicheng Yu",
+      "Yuteng Ye",
+      "Wei Yang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T14:04:18+00:00",
+    "updated": "2026-12-17T14:04:18+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28724v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28724v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "25 pages, 15 figures, 11 tables. Under review",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28582": {
+    "title": "Decoupled Latent Dynamics for Reconstruction-Free World Models",
+    "authors": [
+      "Jiahua Ma",
+      "Qibin Hu",
+      "Yiran Qin",
+      "Xuyang Li",
+      "Wangxin Liu",
+      "Yulan Guo",
+      "Ruimao Zhang"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T12:55:59+00:00",
+    "updated": "2026-12-17T12:55:59+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28582v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28582v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Decoupled Latent Dynamics for Reconstruction-Free World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28528": {
+    "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+    "authors": [
+      "Jin Li",
+      "Yijun Shen",
+      "Mingxi Huang",
+      "Boyao Yang",
+      "Jingheng Ma",
+      "Zhiwei Yu",
+      "Sen Cui",
+      "Changshui Zhang"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-17T12:24:06+00:00",
+    "updated": "2026-12-17T12:24:06+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28528v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28528v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "17 pages, 8 figures. Project page: https://jinnnn.dev/a2-jepa/",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28519": {
+    "title": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+    "authors": [
+      "Xin Wen",
+      "Jiahua Ma",
+      "Wangxin Liu",
+      "Ruimao Zhang"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.CV",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T12:18:45+00:00",
+    "updated": "2026-12-17T12:18:45+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28519v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28519v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "23 pages, 9 figures, including supplementary material",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28335": {
+    "title": "Control-Aware Tokenization for Video World Models of Physical Interaction",
+    "authors": [
+      "Haotian Xue",
+      "Lama Moukheiber",
+      "Yongxin Chen"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T10:20:36+00:00",
+    "updated": "2026-12-17T10:20:36+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28335v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28335v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Control-Aware Tokenization for Video World Models of Physical Interaction",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28314": {
+    "title": "Nambu World Model with Volume Preservation",
+    "authors": [
+      "Zhouyang Yu",
+      "Xiangteng Zhang",
+      "Haimingyue Zhang",
+      "Yang Guan",
+      "Shengbo Eben Li"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-17T10:09:06+00:00",
+    "updated": "2026-12-17T10:09:06+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28314v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28314v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Nambu World Model with Volume Preservation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28093": {
+    "title": "End-to-End Driving via Decoupled Camera-LiDAR World Modeling",
+    "authors": [
+      "Mengxu Ma"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T07:30:34+00:00",
+    "updated": "2026-12-17T07:30:34+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28093v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28093v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "End-to-End Driving via Decoupled Camera-LiDAR World Modeling",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "24 pages, 6 figures, 24 tables",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28074": {
+    "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+    "authors": [
+      "Weixuan Qiao",
+      "Zichao Dong",
+      "Xiaolu Liu",
+      "Xin Zhan",
+      "Junbo Chen",
+      "Jianke Zhu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T07:16:21+00:00",
+    "updated": "2026-12-17T07:16:21+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28074v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28074v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28024": {
+    "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+    "authors": [
+      "Jungbin Cho",
+      "Minsu Kim",
+      "Yiming Huang",
+      "Jiho Park",
+      "Sihaeng Lee",
+      "Seung Hwan Kim",
+      "Jinhyung Kim",
+      "Lingjie Liu"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T06:40:49+00:00",
+    "updated": "2026-12-17T06:40:49+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28024v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28024v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "See as I Move, Move as I See: World Modeling with Human Motion",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "Project website: https://lgai-research.github.io/SeeMo",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28018": {
+    "title": "COMET: Compositional Memory for Temporally Consistent World Models",
+    "authors": [
+      "Jing Gao",
+      "Wei Wang",
+      "Xuecheng Nie",
+      "Luoqi Liu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T06:35:30+00:00",
+    "updated": "2026-12-17T06:35:30+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28018v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28018v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "COMET: Compositional Memory for Temporally Consistent World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.27954": {
+    "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+    "authors": [
+      "Oumayma Bounou",
+      "Yann LeCun"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T05:38:20+00:00",
+    "updated": "2026-12-17T05:38:20+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27954v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27954v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Multiple Shooting for Gradient-Based Planning with World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.27897": {
+    "title": "SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models",
+    "authors": [
+      "Bing Hu",
+      "Helen Chen",
+      "Anita T. Layton"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-17T04:44:37+00:00",
+    "updated": "2026-12-17T04:44:37+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27897v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27897v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "SuperDose: Sample-Efficient Treatment Learning Inside a Neural World Model for Mechanistic Physiological Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "27 pages, 11 figures, 20 tables, including appendices",
+    "relevance_tier": "peripheral"
+  },
+  "2612.27870": {
+    "title": "Inside the Maze: Explicit Planning Costs for Navigation Latent World Models",
+    "authors": [
+      "Liuyang Bai",
+      "Xinhao Liu",
+      "Jing Zhang",
+      "Chen Feng"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T04:09:18+00:00",
+    "updated": "2026-12-17T04:09:18+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27870v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27870v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Inside the Maze: Explicit Planning Costs for Navigation Latent World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.27869": {
+    "title": "Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models",
+    "authors": [
+      "Kenta Ito",
+      "Hideo Saito",
+      "Masashi Hatano"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T04:07:49+00:00",
+    "updated": "2026-12-17T04:07:49+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27869v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27869v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "world_models",
+    "one_line_summary": "Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29442": {
+    "title": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+    "authors": [
+      "Xin Zhou",
+      "Zongchuang Zhao",
+      "Zhibo Yang",
+      "Zhaohai Li",
+      "Dingkang Liang",
+      "Xiang Bai"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T18:59:50+00:00",
+    "updated": "2026-12-17T18:59:50+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29442v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29442v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "DriveMirror: Benchmarking Executable Driving Scene Construction from Video and Language",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "The benchmark data and evaluation toolkit are available at https://github.com/H-EmbodVis/DriveMirror",
+    "relevance_tier": "peripheral"
+  },
+  "2612.29249": {
+    "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+    "authors": [
+      "Yuxiao Chen",
+      "Maximilian Igl",
+      "Peter Karkus",
+      "Alexander Naumann",
+      "Jef Packer",
+      "Bertrand Douillard",
+      "Michael Watson",
+      "Lan Feng",
+      "Boris Ivanovic",
+      "Marco Pavone"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T17:50:37+00:00",
+    "updated": "2026-12-17T17:50:37+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29249v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29249v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29142": {
+    "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+    "authors": [
+      "Advait Gupta",
+      "Hasin Us Sami",
+      "Basak Guler",
+      "Hang Qiu",
+      "Srikanth Krishnamurthy",
+      "Amit Roy-Chowdhury"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T17:01:25+00:00",
+    "updated": "2026-12-17T17:01:25+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29142v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29142v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "EMCoP: Efficient Multi-Task Cooperative Perception",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29057": {
+    "title": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
+    "authors": [
+      "Thang-Anh-Quan Nguyen",
+      "Fusang Wang",
+      "Nathan Piasco",
+      "Luis Roldão",
+      "Moussab Bennehar",
+      "Dzmitry Tsishkou",
+      "Laurent Caraffa",
+      "Fabien Moutarde",
+      "Jean-Philippe Tarel",
+      "Roland Brémond"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T16:18:35+00:00",
+    "updated": "2026-12-17T16:18:35+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29057v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29057v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "JUMEAU: Joint Diffusion for Map-Ego Alignment in Urban Scene Generation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.29045": {
+    "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+    "authors": [
+      "Maia S. Kapur",
+      "Bram Stone",
+      "Angela Cintolesi",
+      "Timothy Boe"
+    ],
+    "categories": [
+      "q-bio.QM",
+      "cs.AI"
+    ],
+    "primary_category": "q-bio.QM",
+    "published": "2026-12-17T16:14:58+00:00",
+    "updated": "2026-12-17T16:14:58+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.29045v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29045v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "cross",
+    "direction": "autonomous_driving",
+    "one_line_summary": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "35 pages, 4 figures, 1 table, and Supporting Information",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28852": {
+    "title": "Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning",
+    "authors": [
+      "Zhenyu Gao",
+      "Yuanchang Liu",
+      "Cunjia Liu",
+      "Yunda Yan"
+    ],
+    "categories": [
+      "cs.RO",
+      "eess.SY"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T14:56:37+00:00",
+    "updated": "2026-12-17T14:56:37+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28852v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28852v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "Timestep Sampling: A Framework for Adding Explicit Time Optimisation to MPPI in Robot Motion Planning",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "9 pages, 8 figures",
+    "relevance_tier": "peripheral"
+  },
+  "2612.28604": {
+    "title": "Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation",
+    "authors": [
+      "Ke Guo",
+      "Chen Lv"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-17T13:06:29+00:00",
+    "updated": "2026-12-17T13:06:29+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28604v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28604v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "Agent-Centric Scene Initialization and Future-Replacement Policy Optimization for Realistic Traffic Simulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.28461": {
+    "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+    "authors": [
+      "Jinlong Wang",
+      "Yuang Jia",
+      "Junhong Lin",
+      "Linhui Wang",
+      "Siyuan Lu",
+      "Yaoyi Li",
+      "Lin Cheng",
+      "Wei Gao"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T11:58:28+00:00",
+    "updated": "2026-12-17T11:58:28+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.28461v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.28461v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "18 pages, 12 figures",
+    "relevance_tier": "peripheral"
+  },
+  "2612.27969": {
+    "title": "Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model",
+    "authors": [
+      "HyunSeo Jang",
+      "MinHyoung Jeoung",
+      "YoungEun Song"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T05:50:42+00:00",
+    "updated": "2026-12-17T05:50:42+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27969v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27969v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "Omnidirectional Terrain Classification for Single-Camera Mobile Robots Using Panoramas From a LiDAR-Conditioned Diffusion Model",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": "8 pages, 4 figures, 8 tables. Submitted to IEEE Sensors Journal. The supplementary material (7 pages) and a supplementary video are included as ancillary files",
+    "relevance_tier": "peripheral"
+  },
+  "2612.27906": {
+    "title": "STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation",
+    "authors": [
+      "Sagun Singh Shrestha",
+      "Saimunur Rahman",
+      "Peyman Moghadam"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-17T04:56:35+00:00",
+    "updated": "2026-12-17T04:56:35+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27906v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27906v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "STaR: Learning Radar Semantic Occupancy with Spatially Grounded Temporal Aggregation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": "Proceedings of the Australasian Conference on Robotics and Automation (ACRA), Canberra, Australia, 2026",
+    "comment": "Published in the 2026 Australasian Conference on Robotics and Automation (ACRA 2026), Canberra, Australia, 30 November-2 December 2026",
+    "relevance_tier": "peripheral"
+  },
+  "2612.27577": {
+    "title": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving",
+    "authors": [
+      "Mona Mirzaie",
+      "Julie Stephany Berrio-Perez",
+      "Bodo Rosenhahn"
+    ],
+    "categories": [
+      "cs.CV",
+      "cs.LG",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-16T21:58:00+00:00",
+    "updated": "2026-12-16T21:58:00+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27577v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27577v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
+    "relevance_tier": "peripheral"
+  },
+  "2612.27334": {
+    "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+    "authors": [
+      "Naman Shah",
+      "Yejin Kim",
+      "Rohun Tripathi",
+      "Sumeet Batra",
+      "Xinyu Zhang",
+      "Tobias Jülg",
+      "Jason Lee",
+      "Jordi Salvador",
+      "Stone Tao",
+      "Yichen Wei",
+      "Alvaro Herrasti",
+      "Harikrishnan Seetharaman",
+      "Rose Hendrix",
+      "Benned Hedegaard",
+      "Dongwon Son",
+      "Wilbert Pumacay",
+      "Yiqing Xu",
+      "Winson Han",
+      "Haibo Zhao",
+      "Eli VanderBilt",
+      "Arth Shukla",
+      "Cornelius Braun",
+      "Yi Ru Wang",
+      "Ge Yan",
+      "Jesse Zhang",
+      "Max Argus",
+      "Florian Shkurti",
+      "Dieter Fox"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-16T18:49:20+00:00",
+    "updated": "2026-12-16T18:49:20+00:00",
+    "abs_url": "http://arxiv.org/abs/2612.27334v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.27334v1",
+    "first_seen": "2026-12-18",
+    "announce_type": "new",
+    "direction": "autonomous_driving",
+    "one_line_summary": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+    "tags": [
+      "🔴 No Code"
+    ],
+    "affiliation_tier": 0,
+    "affiliation_names": [],
+    "scores": {
+      "novelty": 3,
+      "impact": 3,
+      "reproducibility": 3,
+      "focus_relevance": 3,
+      "weighted": 3.0
+    },
+    "has_code": false,
+    "code_url": null,
+    "has_dataset": false,
+    "has_demo": false,
+    "key_terms": [],
+    "journal_ref": null,
+    "comment": null,
     "relevance_tier": "peripheral"
   }
 }
